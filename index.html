@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Context Estimator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Context Estimator</h1>
+  <p class="subtitle">Estimate token usage and see how it fits within model context windows.</p>
+  <div class="layout">
+    <div class="panel">
+      <h2>Input Text</h2>
+      <textarea id="inputText" placeholder="Paste your prompt, document, or conversation here…"></textarea>
+      <div class="meta">
+        <span id="charCount">0 chars</span>
+        <span id="wordCount">0 words</span>
+        <span id="lineCount">0 lines</span>
+      </div>
+    </div>
+    <div class="panel">
+      <h2>Token Estimate</h2>
+      <div class="token-count" id="tokenCount">0</div>
+      <div style="font-size:0.82rem;color:var(--muted);margin-bottom:1rem;">tokens (≈ chars ÷ 4)</div>
+
+      <div class="section-label">Context window fit</div>
+      <div id="modelBars"></div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
